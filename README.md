@@ -1136,6 +1136,7 @@
 - [Secure](https://github.com/unrolled/secure) - HTTP 安全中间件
 - [nuclei](https://github.com/projectdiscovery/nuclei) - 基于YAML语法模板的定制化快速漏洞扫描器
 - [Gitleaks](https://github.com/gitleaks/gitleaks) - 用于在 Git 存储库中查找敏感信息和密钥的开源工具
+- [govulndb-go-security-mcp](https://www.mcpstamp.com/free-servers/govulndb-go-security-mcp/) - Open MCP server for querying official Go Vulnerability Database advisories and aliases. ([GitHub](https://github.com/theluckystrike/govulndb-go-security-mcp))
 
 
 ### 系统信息
