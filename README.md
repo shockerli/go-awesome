@@ -504,6 +504,7 @@
 - [Manba](https://github.com/fagongzi/manba)
 - [Tpk](https://github.com/TykTechnologies/tyk)
 - [BFE](https://github.com/bfenetworks/bfe) - 基于百度统一接入前端开源的七层流量接入系统
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - 开源自托管 AI API 网关 / Token 中转站系统，Go + React，MIT 协议，兼容 OpenAI 与 Anthropic，支持多上游密钥池与自动故障转移
 
 
 ### 序列化
